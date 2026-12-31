@@ -38,8 +38,8 @@ describe('coordinates', () => {
   });
 
   it('towns with a removed point are blank and no longer returned', () => {
-    // 162 offices added from the directory never had a point; 164 had a wrong one.
-    expect(getAllCities().filter((c) => !getCityCoordinates(c)).length).toBe(326);
+    // 162 offices added from the directory never had a point; 179 had a wrong one.
+    expect(getAllCities().filter((c) => !getCityCoordinates(c)).length).toBe(341);
     // Tiriyai (Trincomalee) was stored in Colombo, Ambalangoda (Galle) near Horana.
     for (const id of ['1832', '330', '1837']) expect(getCityCoordinates(getCityById(id)!)).toBeUndefined();
     const colombo = findNearestCities({ latitude: 6.941, longitude: 79.861 }, 10);

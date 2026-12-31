@@ -3,12 +3,14 @@ id,name_en,postcode,district,old_latitude,old_longitude,km_to_nearest_town_in_di
 55,Galapitagala,32066,Ampara,8.09808990,80.68262540,43,far from every other town in its district
 72,Horiwila,50222,Anuradhapura,7.86666700,81.08333300,17,far from every other town in its district
 75,Ihala Puliyankulama,61316,Puttalam,8.15202380,80.56328840,25,far from every other town in its district
+81,Kalawedi Ulpotha,50556,Anuradhapura,7.90669100,80.37530500,,checked by hand: stored in a district far from its own
 83,Kalpitiya,61360,Puttalam,8.32274050,80.40861190,25,far from every other town in its district
 87,Kashyapapura,51032,Polonnaruwa,8.31135180,80.40365080,,same point as towns in another district
 93,Kirimundalama,61362,Puttalam,8.31135180,80.40365080,,same point as towns in another district
 151,Senapura,50284,Anuradhapura,8.00068170,81.15821120,45,far from every other town in its district
 162,Udunuwara Colony,50207,Anuradhapura,7.23197260,80.56606570,10,far from every other town in its district
 165,Vellamanal,31053,Trincomalee,8.31135180,80.40365080,,same point as towns in another district
+187,Beramada,90066,Badulla,6.92125060,79.84778520,,checked by hand: stored in a district far from its own
 192,Central Camp,32050,Ampara,6.99340090,81.05498150,,same point as towns in another district
 193,Damanewela,32126,Ampara,6.99340090,81.05498150,,same point as towns in another district
 264,Rajagalatenna,32068,Ampara,6.98189520,81.07628300,,same point as towns in another district
@@ -36,16 +38,21 @@ id,name_en,postcode,district,old_latitude,old_longitude,km_to_nearest_town_in_di
 677,Gonagalapura,80502,Galle,6.58539480,79.96074000,,same point as towns in another district
 680,Gurulubedda,12236,Kalutara,6.04826920,80.19603960,36,far from every other town in its district
 688,Henegama,11715,Gampaha,6.48387220,80.10097960,43,far from every other town in its district
+689,Hettimulla,71210,Kegalle,6.45807660,79.99080060,,checked by hand: stored in a district far from its own
 702,Ihala Hewessa,80432,Galle,6.58539480,79.96074000,,same point as towns in another district
+708,Maharangalla,71211,Kegalle,6.60155280,79.97532410,,checked by hand: stored in a district far from its own
 713,Meegoda,10504,Colombo,6.58936130,79.96366730,20,far from every other town in its district
 726,Pannala,60160,Kurunegala,6.56600740,79.96254190,79,far from every other town in its district
 732,Pimbura,70472,Ratnapura,6.55867620,80.15681340,16,far from every other town in its district
 736,Ratmale,81030,Matara,6.46117810,80.19808440,22,far from every other town in its district
+750,Weragala,71622,Kegalle,6.52935950,80.00597900,,checked by hand: stored in a district far from its own
 789,Hakmana,81300,Matara,7.31433950,80.80416350,41,far from every other town in its district
 794,Harangalagama,22669,Nuwara Eliya,7.29057150,80.63372620,,same point as towns in another district
 799,Inguruwatta,60064,Kurunegala,7.17678210,80.60216140,28,far from every other town in its district
 821,Lunugama,11062,Gampaha,7.19830890,80.58064470,32,far from every other town in its district
 829,Mahanagapura,32018,Ampara,6.32520790,81.21057130,66,far from every other town in its district
+833,Mangalagama,32069,Ampara,7.29214700,80.63451000,,checked by hand: stored in a district far from its own
+847,Moragahapallama,32012,Ampara,7.30269050,80.62927990,,checked by hand: stored in a district far from its own
 852,Narawelpita,81302,Matara,7.29057150,80.63372620,,same point as towns in another district
 858,Pallekotuwa,20084,Kandy,6.02501430,80.21804080,112,far from every other town in its district
 866,Pubbiliya,21502,Matale,7.38628780,80.48409740,13,far from every other town in its district
@@ -59,6 +66,7 @@ id,name_en,postcode,district,old_latitude,old_longitude,km_to_nearest_town_in_di
 961,Kandaketiya,90020,Badulla,7.25081670,80.37145700,11,far from every other town in its district
 963,Karagahahinna,21014,Matale,7.20704970,80.30170420,,same point as towns in another district
 974,Maldeniya,22021,Nuwara Eliya,6.93595660,80.27603180,20,far from every other town in its district
+976,Maliyadda,90022,Badulla,6.90051230,79.86842270,,checked by hand: stored in a district far from its own
 980,Meetanwala,60066,Kurunegala,7.25133170,80.34637540,,same point as towns in another district
 985,Narangala,90064,Badulla,7.17394400,80.43436400,11,far from every other town in its district
 986,Narangoda,60152,Kurunegala,7.19701280,80.29623850,13,far from every other town in its district
@@ -87,6 +95,7 @@ id,name_en,postcode,district,old_latitude,old_longitude,km_to_nearest_town_in_di
 1109,Kawuduluwewa Stage II,51514,Polonnaruwa,7.48176950,80.36088760,,same point as towns in another district
 1117,Kitulwala,11242,Gampaha,7.50632780,80.53551070,35,far from every other town in its district
 1129,Kumaragama,51412,Polonnaruwa,7.48176950,80.36088760,,same point as towns in another district
+1142,Madalagama,70158,Ratnapura,7.34316800,80.30947190,,checked by hand: stored in a district far from its own
 1154,Mahatalakolawewa,51506,Polonnaruwa,7.48176950,80.36088760,,same point as towns in another district
 1167,Meegaswewa,51508,Polonnaruwa,7.80296150,80.37421630,20,far from every other town in its district
 1181,Mutugala,51064,Polonnaruwa,7.48818930,80.35037220,35,far from every other town in its district
@@ -99,6 +108,7 @@ id,name_en,postcode,district,old_latitude,old_longitude,km_to_nearest_town_in_di
 1210,Pattiya Watta,20118,Kandy,7.48176950,80.36088760,,same point as towns in another district
 1211,Perakanatta,21532,Matale,7.48176950,80.36088760,,same point as towns in another district
 1220,Pothupitiya,70338,Ratnapura,7.35420460,80.17355650,15,far from every other town in its district
+1221,Pujapitiya,20112,Kandy,7.49813340,80.38431860,,checked by hand: stored in a district far from its own
 1223,Ranorawa,50212,Anuradhapura,7.60087940,80.21261090,17,far from every other town in its district
 1224,Rathukohodigala,20818,Kandy,7.48176950,80.36088760,,same point as towns in another district
 1229,Sevanapitiya,51062,Polonnaruwa,7.48176950,80.36088760,,same point as towns in another district
@@ -106,6 +116,7 @@ id,name_en,postcode,district,old_latitude,old_longitude,km_to_nearest_town_in_di
 1239,Tennepanguwa,90072,Badulla,7.48176950,80.36088760,,same point as towns in another district
 1245,Tisogama,60453,Kurunegala,7.59055980,79.83209660,12,far from every other town in its district
 1251,Udahingulwala,20094,Kandy,7.48176950,80.36088760,,same point as towns in another district
+1252,Udawatta,20722,Kandy,7.48949470,80.36093070,,checked by hand: stored in a district far from its own
 1257,Ulpothagama,20965,Kandy,7.48176950,80.36088760,,same point as towns in another district
 1259,Vijithapura,50110,Anuradhapura,7.48176950,80.36088760,,same point as towns in another district
 1269,Watareka,10511,Colombo,7.39726030,80.43543370,55,far from every other town in its district
@@ -125,10 +136,11 @@ id,name_en,postcode,district,old_latitude,old_longitude,km_to_nearest_town_in_di
 1461,Medawelagama,90518,Badulla,7.03447320,81.27600400,,same point as towns in another district
 1462,Miyanakandura,90584,Badulla,6.89064540,81.34544170,,same point as towns in another district
 1489,Yudaganawa,51424,Polonnaruwa,6.77425080,81.23511310,42,far from every other town in its district
+1514,Jangulla,90063,Badulla,6.94971660,80.78910680,,same point as towns in another district
 1517,Karandagolla,20738,Kandy,7.05701940,80.90072450,15,far from every other town in its district
 1520,Kotiyagala,91024,Monaragala,6.78550740,80.68539860,29,far from every other town in its district
-1540,Nishshanka Uyana,22075,Nuwara Eliya,6.94971660,80.78910680,,same point as towns in another district
-1574,Kalingaela,51002,Polonnaruwa,7.94033840,81.01879840,,same point as towns in another district
+1559,Uva Deegalla,90062,Badulla,6.94971660,80.78910680,,same point as towns in another district
+1561,Uva Paranagama,90230,Badulla,6.94971660,80.78910680,,same point as towns in another district
 1576,Mankerni,30442,Batticaloa,7.94033840,81.01879840,41,far from every other town in its district
 1581,Panichankerni,30444,Batticaloa,7.94033840,81.01879840,41,far from every other town in its district
 1588,Aluthgama,12080,Kalutara,7.56666700,79.90000000,71,far from every other town in its district
@@ -140,9 +152,11 @@ id,name_en,postcode,district,old_latitude,old_longitude,km_to_nearest_town_in_di
 1614,Jayasiripura,51246,Polonnaruwa,7.57565870,80.04510950,20,far from every other town in its district
 1616,Kalkudah,30410,Batticaloa,8.11736840,79.71523340,106,far from every other town in its district
 1619,Karativu,32250,Ampara,8.04079130,79.83938600,,same point as towns in another district
+1625,Kottapitiya,51244,Polonnaruwa,7.63588320,79.81706750,,checked by hand: stored in a district far from its own
 1635,Manampitiya,51090,Polonnaruwa,8.04079130,79.83938600,,same point as towns in another district
 1648,Nelumwewa,51096,Polonnaruwa,8.01349020,79.87002700,42,far from every other town in its district
 1658,Saliyawewa Junction,61324,Puttalam,8.19340770,80.09399780,20,far from every other town in its district
+1672,Yodaela,51422,Polonnaruwa,7.56666670,79.86666670,,checked by hand: stored in a district far from its own
 1675,Amunumulla,90204,Badulla,6.71459120,80.78721850,,same point as towns in another district
 1680,Beralapanathara,81541,Matara,6.70557420,80.38473450,,same point as towns in another district
 1684,Bowalagama,82458,Hambantota,6.67928120,80.40647070,31,far from every other town in its district
@@ -158,6 +172,7 @@ id,name_en,postcode,district,old_latitude,old_longitude,km_to_nearest_town_in_di
 1752,Nawalakanda,70469,Ratnapura,6.24460700,80.14345730,35,far from every other town in its district
 1760,Pallekanda,82454,Hambantota,6.63603730,80.68123880,31,far from every other town in its district
 1764,Paragala,81474,Matara,6.59648320,80.33802130,13,far from every other town in its district
+1768,Pinnawala,70130,Ratnapura,7.30097050,80.38715630,,checked by hand: stored in a district far from its own
 1769,Pothdeniya,81538,Matara,6.70824960,80.38266440,13,far from every other town in its district
 1773,Rajgama,80260,Galle,6.71516980,80.46888050,39,far from every other town in its district
 1803,Kallar,30250,Batticaloa,8.58736380,81.21521210,,same point as towns in another district

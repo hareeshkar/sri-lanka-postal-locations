@@ -72,7 +72,8 @@ getCityAlternateNames(city);    // -> ['Negombo']
 ```
 
 `name_en` stays as the register prints it, so store the `id` or `name_en`, not
-what the user typed. Sources for each spelling are in
+what the user typed. The alternates include a few misprints from version 1.0.0,
+kept so stored values still match, so don't show them as names. Sources for each spelling are in
 [`data/alt-names-sources.csv`](./data/alt-names-sources.csv).
 
 ## Data model
@@ -345,14 +346,14 @@ package. The only extra codes here are ten Colombo zones (`00100`, `00300`,
 `00400`, `00700`, `00900`, `01000`, `01100`, `01200`, `01400`, `01500`). This
 check covers the codes, not every name and district.
 
-**Coordinates are approximate, and 326 towns have none.** 162 offices added from
-the directory never had a point. 164 more points from the original data were
-wrong: copied onto towns in another district, or far from every other town in
-their own district (Tiriyai, Trincomalee, was stored in Colombo). All are blank
+**Coordinates are approximate, and 341 towns have none.** 162 offices added from
+the directory never had a point. 179 more points from the original data were
+wrong: copied onto towns in another district, or placed far from their own
+district (Tiriyai, Trincomalee, was stored in Colombo). All are blank
 now, and the old values are in
 [`data/coordinates-removed.csv`](./data/coordinates-removed.csv). Some towns
 still share one point, and no district borders were available to check against,
-so `findNearestCities()` can return a town in a neighbouring district.
+so `findNearestCities()` can return a town in another district.
 
 - This is a **postal-town list**, not a complete list of informal suburbs
   or neighborhoods. For example `Kallady`, a Batticaloa suburb, is not
@@ -413,8 +414,8 @@ Rows that are in neither file were confirmed by the directory with no change.
    `district_id` is now wrong. Update it from `new_district`.
 3. **Changed names and postcodes.** If you store names or postcodes, update
    them from the `old_*` and `new_*` columns.
-4. **Blank coordinates.** 326 rows have empty `latitude` and `longitude`: the
-   162 added rows, and 164 rows whose old point was wrong
+4. **Blank coordinates.** 341 rows have empty `latitude` and `longitude`: the
+   162 added rows, and 179 rows whose old point was wrong
    (`data/coordinates-removed.csv`, which is separate from the changes CSV).
    `Number('')` is `0`, so code that parses them directly gets `0,0`. This
    release's `getCityCoordinates()` returns `undefined` for them instead. The
