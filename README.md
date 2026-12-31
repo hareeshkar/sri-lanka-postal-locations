@@ -345,11 +345,14 @@ package. The only extra codes here are ten Colombo zones (`00100`, `00300`,
 `00400`, `00700`, `00900`, `01000`, `01100`, `01200`, `01400`, `01500`). This
 check covers the codes, not every name and district.
 
-**Coordinates are approximate, and 236 towns have none.** 74 points from the
-original data put a town well outside its district (for example Tiriyai,
-Trincomalee, was stored in Colombo). They are now blank; the old values are in
+**Coordinates are approximate, and 326 towns have none.** 162 offices added from
+the directory never had a point. 164 more points from the original data were
+wrong: copied onto towns in another district, or far from every other town in
+their own district (Tiriyai, Trincomalee, was stored in Colombo). All are blank
+now, and the old values are in
 [`data/coordinates-removed.csv`](./data/coordinates-removed.csv). Some towns
-still share one point, so treat `findNearestCities()` as a district-level hint.
+still share one point, and no district borders were available to check against,
+so `findNearestCities()` can return a town in a neighbouring district.
 
 - This is a **postal-town list**, not a complete list of informal suburbs
   or neighborhoods. For example `Kallady`, a Batticaloa suburb, is not
@@ -410,11 +413,12 @@ Rows that are in neither file were confirmed by the directory with no change.
    `district_id` is now wrong. Update it from `new_district`.
 3. **Changed names and postcodes.** If you store names or postcodes, update
    them from the `old_*` and `new_*` columns.
-4. **Blank coordinates.** The 162 added rows have empty `latitude` and
-   `longitude`. `Number('')` is `0`, so code that parses them directly gets
-   `0,0`. This release's `getCityCoordinates()` returns `undefined` for them
-   instead. The 1.0.0 version has no blank check and returns `0,0`, so upgrade
-   before relying on that result.
+4. **Blank coordinates.** 326 rows have empty `latitude` and `longitude`: the
+   162 added rows, and 164 rows whose old point was wrong
+   (`data/coordinates-removed.csv`, which is separate from the changes CSV).
+   `Number('')` is `0`, so code that parses them directly gets `0,0`. This
+   release's `getCityCoordinates()` returns `undefined` for them instead. The
+   1.0.0 version has no blank check, so upgrade before relying on that result.
 5. **Placeholder postcodes.** No postcode is `"NULL"` any more. Remove any
    workaround that checks for it.
 

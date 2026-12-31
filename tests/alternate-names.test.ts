@@ -25,9 +25,16 @@ describe('alternate spellings', () => {
     ['Pettah', 'Colombo 11', '01100'],
     ['Kollupitiya', 'Colombo 03', '00300'],
     ['Bambalapitiya', 'Colombo 04', '00400'],
+    ['Modera', 'Colombo 15', '01500'],
+    ['Ja Ela', 'Ja-Ela', '11350'],
   ])('finds %s as %s', (typed, official, postcode) => {
     const found = searchCities(typed).map((c) => `${c.name_en} ${c.postcode}`);
     expect(found).toContain(`${official} ${postcode}`);
+  });
+
+  it('puts the town named exactly what was typed first', () => {
+    expect(searchCities('Kotte', 1)[0]!.name_en).toBe('Sri Jayawardenapura');
+    expect(searchCities('Galle', 1)[0]!.name_en).toBe('Galle');
   });
 
   it('works inside a district and for isListedCity', () => {
