@@ -1,0 +1,772 @@
+{
+  "1": [
+    "Akkaraipattu"
+  ],
+  "2": [
+    "Ambagahawatta"
+  ],
+  "12": [
+    "Kannakipuram"
+  ],
+  "25": [
+    "Oluvil"
+  ],
+  "35": [
+    "Samanthurai"
+  ],
+  "39": [
+    "Tirukovil"
+  ],
+  "65": [
+    "Gnanikulama"
+  ],
+  "68": [
+    "Halmillawa Dambulla"
+  ],
+  "71": [
+    "Horowpathana"
+  ],
+  "84": [
+    "Kalukele Badanagala"
+  ],
+  "85": [
+    "Kapugallawa"
+  ],
+  "108": [
+    "Malwanagama"
+  ],
+  "116": [
+    "Mulkiriyawa"
+  ],
+  "118": [
+    "Mutwal",
+    "Modara",
+    "Mattakkuliya",
+    "Madampitiya"
+  ],
+  "127": [
+    "Padavi Sritissapura"
+  ],
+  "131": [
+    "Pahala Maragahawe"
+  ],
+  "142": [
+    "Pihimbiyagolewa"
+  ],
+  "150": [
+    "Seeppukulama"
+  ],
+  "154": [
+    "Sravasthipura"
+  ],
+  "156": [
+    "Thambuttegama"
+  ],
+  "173": [
+    "Akkarasiyaya"
+  ],
+  "175": [
+    "Aluttaramma"
+  ],
+  "180": [
+    "Arawatta"
+  ],
+  "202": [
+    "Dulgolla"
+  ],
+  "229": [
+    "Kiriwanagama"
+  ],
+  "234": [
+    "Liyangahawela"
+  ],
+  "236": [
+    "Lunuwatta"
+  ],
+  "237": [
+    "Madulsima"
+  ],
+  "246": [
+    "Meegahakiula"
+  ],
+  "259": [
+    "Pelagahatenna"
+  ],
+  "265": [
+    "Rathkarawwa"
+  ],
+  "266": [
+    "Ridimaliyadda"
+  ],
+  "272": [
+    "Soranathota"
+  ],
+  "274": [
+    "Timbirigaspitiya"
+  ],
+  "287": [
+    "Addalachchenai"
+  ],
+  "297": [
+    "Kaluwankemy"
+  ],
+  "301": [
+    "Kattankudy"
+  ],
+  "305": [
+    "Kokkaddicholai"
+  ],
+  "309": [
+    "Murakottanchanai"
+  ],
+  "326": [
+    "Valaichchenai"
+  ],
+  "332": [
+    "Avissawella"
+  ],
+  "338": [
+    "Colombo 8"
+  ],
+  "344": [
+    "Hiripitya"
+  ],
+  "357": [
+    "Malabe"
+  ],
+  "361": [
+    "Napawela"
+  ],
+  "372": [
+    "Sri Jayawardenepura",
+    "Kotte",
+    "Sri Jayawardenepura Kotte"
+  ],
+  "376": [
+    "Colombo 6",
+    "Wellawatte",
+    "Pamankada"
+  ],
+  "420": [
+    "Mahawela Sinhapura"
+  ],
+  "424": [
+    "Meda-Keembiya"
+  ],
+  "428": [
+    "Nawandagala"
+  ],
+  "440": [
+    "Rantotuwila"
+  ],
+  "441": [
+    "Talagampola"
+  ],
+  "450": [
+    "Unawitiya"
+  ],
+  "455": [
+    "Wanchawela"
+  ],
+  "473": [
+    "Biyagama IPZ"
+  ],
+  "475": [
+    "Bollete (WP)"
+  ],
+  "519": [
+    "Katunayake(FTZ)"
+  ],
+  "540": [
+    "Miriswatta"
+  ],
+  "548": [
+    "Negombo"
+  ],
+  "552": [
+    "Niwandama"
+  ],
+  "567": [
+    "Ruggahawila"
+  ],
+  "574": [
+    "Udathuthiripitiya"
+  ],
+  "576": [
+    "Uggalboda"
+  ],
+  "582": [
+    "Walpola (WP)"
+  ],
+  "611": [
+    "Iththa Demaliya"
+  ],
+  "626": [
+    "Meegahajandura"
+  ],
+  "641": [
+    "Tangalle"
+  ],
+  "650": [
+    "Weerawila NewTown"
+  ],
+  "677": [
+    "Gonagalpura"
+  ],
+  "680": [
+    "Gurulubadda"
+  ],
+  "691": [
+    "Ittapana"
+  ],
+  "702": [
+    "Ihalahewessa"
+  ],
+  "720": [
+    "Nawattuduwa"
+  ],
+  "738": [
+    "Talgaswela"
+  ],
+  "755": [
+    "Ambagahapelessa"
+  ],
+  "805": [
+    "Kapuliyadde"
+  ],
+  "812": [
+    "Kobonila"
+  ],
+  "840": [
+    "Meetalawa"
+  ],
+  "848": [
+    "Murutalawa"
+  ],
+  "849": [
+    "Muruthagahamulla"
+  ],
+  "851": [
+    "Naranpanawa"
+  ],
+  "862": [
+    "Pattitalawa"
+  ],
+  "864": [
+    "Pilimathalawa"
+  ],
+  "872": [
+    "Rambukwella"
+  ],
+  "876": [
+    "Senarathwela"
+  ],
+  "882": [
+    "Udatalawinna"
+  ],
+  "884": [
+    "Ududumbara"
+  ],
+  "896": [
+    "Werapitya"
+  ],
+  "898": [
+    "Wettawa"
+  ],
+  "905": [
+    "Alutnuwara"
+  ],
+  "915": [
+    "Beligala(Sab)"
+  ],
+  "919": [
+    "Bopitiya (SAB)"
+  ],
+  "930": [
+    "Deraniyagala"
+  ],
+  "940": [
+    "Galpatha(Sab)"
+  ],
+  "946": [
+    "Hakbellawaka"
+  ],
+  "947": [
+    "Halloluwa"
+  ],
+  "961": [
+    "Kandaketya"
+  ],
+  "963": [
+    "Karagahinna"
+  ],
+  "964": [
+    "Kegalla"
+  ],
+  "981": [
+    "Migastenna Sabara"
+  ],
+  "1002": [
+    "Colombo 2",
+    "Slave Island",
+    "Kompanyaweediya"
+  ],
+  "1007": [
+    "Thotawella"
+  ],
+  "1008": [
+    "Udaha Hawupe"
+  ],
+  "1015": [
+    "Wanaluwewa"
+  ],
+  "1031": [
+    "Poonakary"
+  ],
+  "1033": [
+    "Alahengama"
+  ],
+  "1043": [
+    "Bamunukotuwa"
+  ],
+  "1077": [
+    "Gokaralla"
+  ],
+  "1090": [
+    "Horambawa"
+  ],
+  "1109": [
+    "Kawuduluwewa Stagell"
+  ],
+  "1119": [
+    "Kohilagedara"
+  ],
+  "1127": [
+    "Kudakatnoruwa"
+  ],
+  "1139": [
+    "Lonahettiya"
+  ],
+  "1165": [
+    "Medivawa"
+  ],
+  "1166": [
+    "Meegalawa"
+  ],
+  "1174": [
+    "Mirihanagama"
+  ],
+  "1198": [
+    "Palapathwela"
+  ],
+  "1212": [
+    "Periyakadneluwa"
+  ],
+  "1218": [
+    "Polpithigama"
+  ],
+  "1231": [
+    "Sirisetagama"
+  ],
+  "1246": [
+    "Thorayaya"
+  ],
+  "1258": [
+    "Usgala Siyabmalangamuwa"
+  ],
+  "1273": [
+    "Welawa Juncton"
+  ],
+  "1275": [
+    "Wellagala"
+  ],
+  "1294": [
+    "Barawardhana Oya"
+  ],
+  "1300": [
+    "Delwite"
+  ],
+  "1305": [
+    "Dunkolawatta"
+  ],
+  "1308": [
+    "Etanawala"
+  ],
+  "1319": [
+    "Kalundawa"
+  ],
+  "1322": [
+    "Kibissa"
+  ],
+  "1336": [
+    "Melipitiya"
+  ],
+  "1350": [
+    "Sinhagama"
+  ],
+  "1367": [
+    "Athuraliya"
+  ],
+  "1377": [
+    "Devinuwara (Dondra)"
+  ],
+  "1383": [
+    "Gomilamawarala"
+  ],
+  "1402": [
+    "Mediripitiya"
+  ],
+  "1408": [
+    "Naimana"
+  ],
+  "1436": [
+    "Bibile"
+  ],
+  "1443": [
+    "Ettiliwewa"
+  ],
+  "1451": [
+    "Kandawinna"
+  ],
+  "1460": [
+    "Medagana"
+  ],
+  "1463": [
+    "Moneragala"
+  ],
+  "1464": [
+    "Moretuwegama"
+  ],
+  "1479": [
+    "Suriara"
+  ],
+  "1480": [
+    "Thanamalwila"
+  ],
+  "1485": [
+    "Wedikumbura"
+  ],
+  "1490": [
+    "Mullativu"
+  ],
+  "1509": [
+    "Hapugasthalawa"
+  ],
+  "1527": [
+    "Laxapana"
+  ],
+  "1540": [
+    "Nissanka Uyana"
+  ],
+  "1545": [
+    "Panvila"
+  ],
+  "1553": [
+    "Santhipura"
+  ],
+  "1554": [
+    "Talawakelle"
+  ],
+  "1558": [
+    "Udapussallawa"
+  ],
+  "1561": [
+    "Uvaparanagama"
+  ],
+  "1576": [
+    "Mankemi"
+  ],
+  "1579": [
+    "Orubendi Siyambalawa"
+  ],
+  "1581": [
+    "Panichankemi"
+  ],
+  "1586": [
+    "Wijayabapura"
+  ],
+  "1588": [
+    "Alutgama"
+  ],
+  "1589": [
+    "Alutwewa"
+  ],
+  "1617": [
+    "Kalladiya"
+  ],
+  "1619": [
+    "Karathivu"
+  ],
+  "1623": [
+    "Koswatta"
+  ],
+  "1635": [
+    "Mampitiya"
+  ],
+  "1643": [
+    "Muttibendiwila"
+  ],
+  "1653": [
+    "Parakramasamudraya"
+  ],
+  "1660": [
+    "Siyambalagashene"
+  ],
+  "1665": [
+    "Uridyawa"
+  ],
+  "1666": [
+    "Vanathawilluwa"
+  ],
+  "1667": [
+    "Waikkal"
+  ],
+  "1670": [
+    "Wijeyakatupotha"
+  ],
+  "1683": [
+    "Bomluwageaina"
+  ],
+  "1694": [
+    "Ekamutugama"
+  ],
+  "1716": [
+    "Ittakanda"
+  ],
+  "1730": [
+    "Kolambage Ara"
+  ],
+  "1744": [
+    "Medagalature"
+  ],
+  "1748": [
+    "Moragala Kirillapone"
+  ],
+  "1754": [
+    "Niralagama"
+  ],
+  "1755": [
+    "Nivitigala"
+  ],
+  "1757": [
+    "Opanayaka"
+  ],
+  "1773": [
+    "Rathgama"
+  ],
+  "1776": [
+    "Sewanagala"
+  ],
+  "1779": [
+    "Thalakolahinna"
+  ],
+  "1780": [
+    "Thanjantenna"
+  ],
+  "1781": [
+    "Theppanawa"
+  ],
+  "1782": [
+    "Thunkama"
+  ],
+  "1796": [
+    "Buckmigama"
+  ],
+  "1797": [
+    "China Bay"
+  ],
+  "1799": [
+    "Echchilampattai"
+  ],
+  "1805": [
+    "Kantalai"
+  ],
+  "1806": [
+    "Kantalai Sugar Factory"
+  ],
+  "1816": [
+    "Mawadichenai"
+  ],
+  "1818": [
+    "Muttur"
+  ],
+  "1823": [
+    "Rottawewa"
+  ],
+  "1832": [
+    "Tiriyayi"
+  ],
+  "1837": [
+    "Colombo 1",
+    "Fort",
+    "Colombo Fort",
+    "Kotuwa"
+  ],
+  "1838": [
+    "Colombo 3",
+    "Kollupitiya",
+    "Colpetty"
+  ],
+  "1839": [
+    "Colombo 4",
+    "Bambalapitiya"
+  ],
+  "1840": [
+    "Colombo 5",
+    "Narahenpita",
+    "Kirulapone",
+    "Thimbirigasyaya"
+  ],
+  "1841": [
+    "Colombo 7",
+    "Cinnamon Gardens",
+    "Kurunduwatte"
+  ],
+  "1842": [
+    "Colombo 9",
+    "Dematagoda"
+  ],
+  "1843": [
+    "Maradana"
+  ],
+  "1844": [
+    "Pettah",
+    "Pitakotuwa"
+  ],
+  "1845": [
+    "Hulftsdorp",
+    "Aluthkade"
+  ],
+  "1846": [
+    "Grandpass"
+  ],
+  "1926": [
+    "Ratmalana"
+  ],
+  "1978": [
+    "Allaipiddi"
+  ],
+  "1979": [
+    "Allaveddi"
+  ],
+  "1981": [
+    "Anaikoddai"
+  ],
+  "1982": [
+    "Analaitivu"
+  ],
+  "1984": [
+    "Atchuveli"
+  ],
+  "1987": [
+    "Chullipuram"
+  ],
+  "1992": [
+    "Eluvaitivu"
+  ],
+  "1993": [
+    "Erialai"
+  ],
+  "1995": [
+    "Kankesanthurai"
+  ],
+  "2000": [
+    "Kokuvil"
+  ],
+  "2003": [
+    "Kudatanai"
+  ],
+  "2005": [
+    "Mandaitivu"
+  ],
+  "2013": [
+    "Nainathivu"
+  ],
+  "2018": [
+    "Pungudutivu"
+  ],
+  "2024": [
+    "Thellippallai"
+  ],
+  "2028": [
+    "Valvettithurai"
+  ],
+  "2042": [
+    "Iranaitiv"
+  ],
+  "2043": [
+    "Iyyakachchi"
+  ],
+  "2044": [
+    "Kavutharimunai"
+  ],
+  "2051": [
+    "Punakari-Nallur"
+  ],
+  "2055": [
+    "Thalaiyadi"
+  ],
+  "2059": [
+    "Vannerikkulam"
+  ],
+  "2081": [
+    "Muththaiyankaddukulam"
+  ],
+  "2083": [
+    "Oddusudan"
+  ],
+  "2088": [
+    "Vavunakkulam"
+  ],
+  "2089": [
+    "Visvamadukulam"
+  ],
+  "2093": [
+    "Ethawetunuwewa"
+  ],
+  "2097": [
+    "Mullathivu"
+  ],
+  "2099": [
+    "Welioya"
+  ],
+  "2139": [
+    "Chemamadukulam"
+  ],
+  "2140": [
+    "Iranai lluppaikulam"
+  ],
+  "2164": [
+    "Poovarasankulam"
+  ],
+  "2175": [
+    "Athimottai"
+  ],
+  "2178": [
+    "Illuppaikadavai"
+  ],
+  "2181": [
+    "Madhu Church"
+  ],
+  "2182": [
+    "Madhu Road"
+  ],
+  "2194": [
+    "Periyamadhu"
+  ],
+  "2197": [
+    "Potkerny"
+  ],
+  "2200": [
+    "Thalaimannar"
+  ],
+  "2206": [
+    "Uyilankulam"
+  ],
+  "2212": [
+    "Vidataltivu"
+  ],
+  "2219": [
+    "Wellawatte"
+  ]
+}

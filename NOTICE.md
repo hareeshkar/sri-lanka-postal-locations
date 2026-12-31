@@ -36,6 +36,11 @@ Version 1.0.0 contained the uncorrected data. The changes, the removed rows,
 and what to update in existing code are described in the README section
 "Upgrading from 1.0.0: data corrections".
 
+Alternate spellings in `src/data/alt-names.json` come from the names used in
+version 1.0.0, from the area names in Wikipedia's
+[Areas of Colombo](https://en.wikipedia.org/wiki/Areas_of_Colombo), and from
+common romanisations added by the author. See `data/alt-names-sources.csv`.
+
 This package is not affiliated with or endorsed by Sri Lanka Post or any
 government body. The data reflects the 2022 directory and may not match
 later postcode changes.

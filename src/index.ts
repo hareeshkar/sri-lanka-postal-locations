@@ -19,6 +19,7 @@ export {
   searchCities,
   getCityById,
   getCitiesByPostcode,
+  getCityAlternateNames,
 } from './cities';
 
 export { getCityCoordinates, getDistanceKm, findNearestCities } from './geo';

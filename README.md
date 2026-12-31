@@ -25,6 +25,7 @@ covers the full hierarchy in one place.
 ## Table of contents
 
 - [Install](#install)
+- [Other spellings](#other-spellings)
 - [Data model](#data-model)
 - [The picker hierarchy](#the-picker-hierarchy-the-important-part)
 - [Quick start](#quick-start)
@@ -57,6 +58,22 @@ yarn add sri-lanka-postal-locations
 
 Requires Node.js >= 16 (or any modern bundler/RN/Expo target). No peer
 dependencies.
+
+## Other spellings
+
+The register spells some towns differently from how people type them. Search,
+`searchCitiesInDistrict` and `isListedCity` accept both:
+
+```ts
+searchCities('Negombo');        // -> Negambo, 11500
+searchCities('Avissawella');    // -> Seethawakapura, 10700
+searchCities('Pettah');         // -> Colombo 11, 01100
+getCityAlternateNames(city);    // -> ['Negombo']
+```
+
+`name_en` stays as the register prints it, so store the `id` or `name_en`, not
+what the user typed. Sources for each spelling are in
+[`data/alt-names-sources.csv`](./data/alt-names-sources.csv).
 
 ## Data model
 
@@ -282,6 +299,7 @@ const cityValue = isListedCity('Batticaloa', formInput)
 | `searchCities` | `(query: string, limit?: number) => SriLankaCity[]` | Country-wide typeahead by `name_en` substring or postcode substring. |
 | `getCityById` | `(id: string) => SriLankaCity \| undefined` | Lookup by id. |
 | `getCitiesByPostcode` | `(postcode: string) => SriLankaCity[]` | Reverse a postcode to its town(s) — a postcode can map to more than one town. |
+| `getCityAlternateNames` | `(city: SriLankaCity) => string[]` | Other English spellings that search also accepts. Empty for most towns. |
 
 ### Geo
 
@@ -320,6 +338,18 @@ a 2022 edition, so postcodes assigned since then are not reflected yet.
 The 162 post offices added from the directory have no Sinhala or Tamil names
 and no coordinates yet, because the government directory does not carry them.
 `getCityCoordinates()` returns `undefined` for those rows.
+
+**Checked against the online register on 2027-01-01.** All 2,111 codes in the
+["Search by Postal Code" list](https://slpost.gov.lk/postcode_new/) are in this
+package. The only extra codes here are ten Colombo zones (`00100`, `00300`,
+`00400`, `00700`, `00900`, `01000`, `01100`, `01200`, `01400`, `01500`). This
+check covers the codes, not every name and district.
+
+**Coordinates are approximate, and 236 towns have none.** 74 points from the
+original data put a town well outside its district (for example Tiriyai,
+Trincomalee, was stored in Colombo). They are now blank; the old values are in
+[`data/coordinates-removed.csv`](./data/coordinates-removed.csv). Some towns
+still share one point, so treat `findNearestCities()` as a district-level hint.
 
 - This is a **postal-town list**, not a complete list of informal suburbs
   or neighborhoods. For example `Kallady`, a Batticaloa suburb, is not

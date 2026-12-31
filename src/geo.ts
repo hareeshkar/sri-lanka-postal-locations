@@ -40,6 +40,8 @@ export interface NearestCityResult {
   distanceKm: number;
 }
 
+const trailingZeros = (postcode: string): number => postcode.length - postcode.replace(/0+$/, '').length;
+
 /**
  * Finds the closest known postal town(s) to a coordinate. Useful for reverse-geocoding
  * a GPS position to a district/postcode without an external API call.
@@ -54,6 +56,11 @@ export const findNearestCities = (
     if (!cityCoords) continue;
     results.push({ city, distanceKm: getDistanceKm(coordinates, cityCoords) });
   }
-  results.sort((a, b) => a.distanceKm - b.distanceKm);
+  // Several towns can share one stored point. Put the lead post office first
+  // (its postcode ends in more zeros, e.g. 50000 before 50554).
+  results.sort(
+    (a, b) =>
+      a.distanceKm - b.distanceKm || trailingZeros(b.city.postcode) - trailingZeros(a.city.postcode),
+  );
   return results.slice(0, Math.max(0, limit));
 };
